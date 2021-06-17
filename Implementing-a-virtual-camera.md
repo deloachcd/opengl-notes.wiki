@@ -1,0 +1,2 @@
+![camera1.png](https://github.com/deloachcd/opengl-notes/blob/c082131c4886f57a9dc353e25e760ff7a61983c5/Virtual%20Camera/virtual_camera_1.png)
+![camera2.png](https://github.com/deloachcd/opengl-notes/blob/c082131c4886f57a9dc353e25e760ff7a61983c5/Virtual%20Camera/virtual_camera_2.png)
