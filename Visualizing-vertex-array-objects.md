@@ -1,3 +1,2 @@
-VAO Visualization/vao_visualization_1.png
-![vao_visualization_1.png](/VAO Visualization/vao_visualization_1.png)
-![vao_visualization_2.png](/VAO Visualization/vao_visualization_2.png)
+![vao_visualization_1.png](https://github.com/deloachcd/opengl-notes/blob/c082131c4886f57a9dc353e25e760ff7a61983c5/VAO%20Visualization/vao_visualization_1.png)
+![vao_visualization_2.png](https://github.com/deloachcd/opengl-notes/blob/c082131c4886f57a9dc353e25e760ff7a61983c5/VAO%20Visualization/vao_visualization_2.png)
