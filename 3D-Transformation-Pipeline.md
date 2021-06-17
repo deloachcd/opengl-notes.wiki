@@ -1,0 +1,1 @@
+![image](https://github.com/deloachcd/opengl-notes/blob/c28f2a8571ecfd93aaec93d5d8db8dfee831593c/3D%20Transformation%20Pipeline/pipeline.png)
