@@ -1,0 +1,2 @@
+![animation-notes](https://github.com/deloachcd/opengl-notes/blob/bae6c4c14df392ae745ec67e7d0c43f083a128bd/Animation/animation-programming-1.jpg)
+![12-principles-of-animation](https://github.com/deloachcd/opengl-notes/blob/bae6c4c14df392ae745ec67e7d0c43f083a128bd/Animation/12-principles.gif)
